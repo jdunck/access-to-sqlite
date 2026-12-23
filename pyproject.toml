@@ -1,0 +1,22 @@
+[project]
+name = "access-to-sqlite"
+version = "0.1.0"
+description = "Convert Microsoft Access (.mdb/.accdb) databases to SQLite"
+readme = "README.md"
+authors = [
+    { name = "Jeremy Dunck", email = "jdunck@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+access-to-sqlite = "access_to_sqlite.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9.16,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
